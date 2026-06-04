@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce Theme for 50ShadesOfBundles",
+  "description": "Premium luxury human hair e-commerce theme with WooCommerce direct sync, customizable length/quality grids, ready-to-ship stockpiles and Gemini AI co-authored blogging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
